@@ -1,0 +1,2 @@
+abusezero==0.2.0
+Django~=5.2

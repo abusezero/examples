@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout</title>
+  </head>
+  <body>
+    <main>
+      <h1>Checkout</h1>
+
+      <dl>
+        <dt>Annual plan</dt>
+        <dd id="subtotal"></dd>
+        <dt>Discount</dt>
+        <dd id="discount"></dd>
+        <dt>Total</dt>
+        <dd id="total"></dd>
+      </dl>
+
+      <form id="discount-form">
+        <label>
+          Discount code
+          <input name="code" autocomplete="off" required aria-describedby="notice" />
+        </label>
+        <button type="submit" value="evaluate-first">Apply code (evaluate first)</button>
+        <button type="submit" value="grant-first">Apply code (grant first)</button>
+      </form>
+
+      <p id="notice" role="status"></p>
+
+      <button id="pay" type="button">Pay now</button>
+      <button id="cancel" type="button">Cancel checkout</button>
+    </main>
+
+    <script type="module" src="/checkout.js"></script>
+  </body>
+</html>
