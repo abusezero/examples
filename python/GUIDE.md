@@ -53,7 +53,7 @@ Collection runs by default, and your consent tool decides two things on this pag
 
 ```js
       const sdk = consentTool.allows("security")
-        ? import("https://abusezero.com/sdk/abusezero-browser-0.15.0.js?key={{ publishable_key }}").catch(() => null)
+        ? import("https://abusezero.com/sdk/abusezero-browser-0.16.0.js?key={{ publishable_key }}").catch(() => null)
         : Promise.resolve(null);
 ```
 

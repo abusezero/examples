@@ -2,7 +2,7 @@
 
 # Import claim history
 
-Importing the benefits you granted before AbuseZero means a user who already had one is recognized from their first evaluation. This recipe sends your past trials from code with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.15.0, in batches, then reviews and confirms each import. It follows [Import claim history](https://docs.abusezero.com/docs/guides/import-claim-history?utm_source=github&utm_medium=readme).
+Importing the benefits you granted before AbuseZero means a user who already had one is recognized from their first evaluation. This recipe sends your past trials from code with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.16.0, in batches, then reviews and confirms each import. It follows [Import claim history](https://docs.abusezero.com/docs/guides/import-claim-history?utm_source=github&utm_medium=readme).
 
 This is reference code, written to be read and copied from. It isn't meant to be run or deployed.
 

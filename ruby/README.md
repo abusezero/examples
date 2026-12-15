@@ -4,7 +4,7 @@
 
 AbuseZero is an abuse prevention API for SaaS. Prevent users from creating extra accounts to repeatedly claim your trials, free plans, credits, and other benefits.
 
-This sample protects a referral reward, one benefit with the key `referral_reward`. It uses Rails 8.1 and the [AbuseZero Ruby SDK](https://docs.abusezero.com/docs/tools/ruby-sdk?utm_source=github&utm_medium=readme) 0.2.0.
+This sample protects a referral reward, one benefit with the key `referral_reward`. It uses Rails 8.1 and the [AbuseZero Ruby SDK](https://docs.abusezero.com/docs/tools/ruby-sdk?utm_source=github&utm_medium=readme) 0.3.0.
 
 A referral reward pays both sides: the person who signed up through a referral link, and the person who shared it. Every extra account someone creates through their own link pays them twice. Each claim is evaluated, so a referral reward goes to people, not to accounts made to collect it.
 

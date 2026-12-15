@@ -43,7 +43,7 @@ Evaluating first is the recommended pattern, and the one the [Evaluate in the ba
 | `your_app.go` | In-memory stand-ins for your own sessions, claims, credit ledger, transactions, job queue, review, alerting and notices. |
 | `templates/claim_credits.html` | The page. Loads the standalone browser script when your consent tool allows it, and posts the claim with the device token. |
 | `cmd/setup/main.go` | Creates the `api_credits` benefit and its webhook endpoint, and stores the signing secret. |
-| `go.mod` | The module and its one requirement, the AbuseZero Go SDK v0.2.0. |
+| `go.mod` | The module and its one requirement, the AbuseZero Go SDK v0.3.0. |
 
 [GUIDE.md](GUIDE.md) walks through the code in the order it runs. [NOTES.md](NOTES.md) covers what to replace, why the code works this way and the edge cases.
 

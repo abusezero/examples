@@ -27,7 +27,7 @@
       // resolves to null when the script didn't load on the page: your consent tool kept it from
       // loading, or the browser couldn't fetch it.
       const sdk = consentTool.allows("security")
-        ? import("https://abusezero.com/sdk/abusezero-browser-0.15.0.js?key={{.PublishableKey}}").catch(() => null)
+        ? import("https://abusezero.com/sdk/abusezero-browser-0.16.0.js?key={{.PublishableKey}}").catch(() => null)
         : Promise.resolve(null);
 
       // When a visitor withdraws consent, forgetBrowser() removes what the SDK stored in this

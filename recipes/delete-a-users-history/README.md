@@ -2,7 +2,7 @@
 
 # Delete a user's history
 
-Deleting a user's history removes their claims and outcomes from your workspace, for example when they ask you to erase their data. This recipe does it in two steps with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.15.0: a dry-run deletion to check what would be removed, then the deletion itself, followed until it finishes. It follows [Export and delete data](https://docs.abusezero.com/docs/guides/export-and-delete-data?utm_source=github&utm_medium=readme).
+Deleting a user's history removes their claims and outcomes from your workspace, for example when they ask you to erase their data. This recipe does it in two steps with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.16.0: a dry-run deletion to check what would be removed, then the deletion itself, followed until it finishes. It follows [Export and delete data](https://docs.abusezero.com/docs/guides/export-and-delete-data?utm_source=github&utm_medium=readme).
 
 This is reference code, written to be read and copied from. It isn't meant to be run or deployed.
 

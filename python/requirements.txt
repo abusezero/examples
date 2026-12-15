@@ -1,2 +1,2 @@
-abusezero==0.2.0
+abusezero==0.3.0
 Django~=5.2

@@ -4,7 +4,7 @@
 
 AbuseZero is an abuse prevention API for SaaS. Prevent users from creating extra accounts to repeatedly claim your trials, free plans, credits, and other benefits.
 
-This sample protects a paid introductory trial, one benefit with the key `intro_trial`. It uses Laravel 13 and the [AbuseZero PHP SDK](https://docs.abusezero.com/docs/tools/php-sdk?utm_source=github&utm_medium=readme) 0.2.0.
+This sample protects a paid introductory trial, one benefit with the key `intro_trial`. It uses Laravel 13 and the [AbuseZero PHP SDK](https://docs.abusezero.com/docs/tools/php-sdk?utm_source=github&utm_medium=readme) 0.3.0.
 
 A paid introductory trial costs little, and every extra account someone creates gets the introductory price again. Each claim is evaluated, so one person can't keep paying the trial price instead of the full one.
 

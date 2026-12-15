@@ -2,7 +2,7 @@
 
 # Send identifiers
 
-Every identifier you send is checked against your workspace's full claim history, so the more you send, the more connections AbuseZero can see. This recipe builds the identifiers part of an evaluation with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.15.0: a payment method fingerprint, a hashed phone number and a hashed custom identifier, alongside the device token. It follows [Send identifiers](https://docs.abusezero.com/docs/guides/send-identifiers?utm_source=github&utm_medium=readme).
+Every identifier you send is checked against your workspace's full claim history, so the more you send, the more connections AbuseZero can see. This recipe builds the identifiers part of an evaluation with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.16.0: a payment method fingerprint, a hashed phone number and a hashed custom identifier, alongside the device token. It follows [Send identifiers](https://docs.abusezero.com/docs/guides/send-identifiers?utm_source=github&utm_medium=readme).
 
 This is reference code, written to be read and copied from. It isn't meant to be run or deployed.
 

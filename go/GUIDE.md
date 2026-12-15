@@ -66,7 +66,7 @@ c := claimFor(u.ID)
 
 ```js
 const sdk = consentTool.allows("security")
-  ? import("https://abusezero.com/sdk/abusezero-browser-0.15.0.js?key={{.PublishableKey}}").catch(() => null)
+  ? import("https://abusezero.com/sdk/abusezero-browser-0.16.0.js?key={{.PublishableKey}}").catch(() => null)
   : Promise.resolve(null);
 ```
 

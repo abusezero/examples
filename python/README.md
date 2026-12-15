@@ -4,7 +4,7 @@
 
 AbuseZero is an abuse prevention API for SaaS. Prevent users from creating extra accounts to repeatedly claim your trials, free plans, credits, and other benefits.
 
-This sample protects a free plan, one benefit with the key `free_plan`. It uses Django and the [AbuseZero Python SDK](https://docs.abusezero.com/docs/tools/python-sdk?utm_source=github&utm_medium=readme) 0.2.0.
+This sample protects a free plan, one benefit with the key `free_plan`. It uses Django and the [AbuseZero Python SDK](https://docs.abusezero.com/docs/tools/python-sdk?utm_source=github&utm_medium=readme) 0.3.0.
 
 A free plan comes with a free allowance, and every extra account someone creates gets that allowance again. Each claim of the free plan is evaluated, so one person can't multiply it.
 

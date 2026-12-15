@@ -2,7 +2,7 @@
 
 # Monitor your integration
 
-This recipe keeps watch over your AbuseZero integration with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.15.0. A scheduled check reads the integration status and recent skipped evaluations, and a worker follows your workspace's account events. Both alert your team when something needs attention. It follows [Monitor your integration](https://docs.abusezero.com/docs/guides/monitor-your-integration?utm_source=github&utm_medium=readme).
+This recipe keeps watch over your AbuseZero integration with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.16.0. A scheduled check reads the integration status and recent skipped evaluations, and a worker follows your workspace's account events. Both alert your team when something needs attention. It follows [Monitor your integration](https://docs.abusezero.com/docs/guides/monitor-your-integration?utm_source=github&utm_medium=readme).
 
 This is reference code, written to be read and copied from. It isn't meant to be run or deployed.
 

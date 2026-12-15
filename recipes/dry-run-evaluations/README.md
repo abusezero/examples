@@ -2,7 +2,7 @@
 
 # Dry-run evaluations
 
-A dry-run evaluation runs a claim through the full evaluation and returns the result, without creating a claim, an evaluation or an outcome. This recipe runs dry-run evaluations of claims whose right result your team already knows, with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.15.0, and reports any that come out differently. It follows [Test changes safely](https://docs.abusezero.com/docs/guides/test-changes-safely?utm_source=github&utm_medium=readme).
+A dry-run evaluation runs a claim through the full evaluation and returns the result, without creating a claim, an evaluation or an outcome. This recipe runs dry-run evaluations of claims whose right result your team already knows, with the [AbuseZero Node.js SDK](https://docs.abusezero.com/docs/tools/server-sdk?utm_source=github&utm_medium=readme) 0.16.0, and reports any that come out differently. It follows [Test changes safely](https://docs.abusezero.com/docs/guides/test-changes-safely?utm_source=github&utm_medium=readme).
 
 This is reference code, written to be read and copied from. It isn't meant to be run or deployed.
 
